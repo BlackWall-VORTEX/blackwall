@@ -1,0 +1,4 @@
+env_id               = "bw-ambiente-exemplo"
+nodes                = 3
+region               = "brazilsouth"
+admin_ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQD..."

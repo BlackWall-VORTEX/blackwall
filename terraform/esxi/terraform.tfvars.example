@@ -1,0 +1,9 @@
+env_id           = "bw-ambiente-exemplo"
+nodes            = 3
+region           = "Datacenter"
+vsphere_user     = "administrator@vsphere.local"
+vsphere_password = "SUBSTITUIR_SENHA"
+vsphere_server   = "vcenter.local"
+template_name    = "ubuntu-22-template"
+network_name     = "VM Network"
+datastore        = "datastore1"
